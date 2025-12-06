@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guide complet du Livret de suivi des compétences professionnelles pour le Titre Professionnel Développeur Web et Web Mobile (DWWM) 2025 - RNCP37674. Suivi de progression et validation des compétences.">
+    <meta name="keywords" content="DWWM, Livret de suivi, Compétences, Titre Professionnel, Développeur Web, Formation 2025, RNCP37674, Évaluation">
+    <meta name="author" content="MODE 83 - Jean-Claude Lugo, formateur chez MODE 83, centre du numérique et des innovations, Draguignan, France">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6366f1">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Livret de suivi DWWM 2025 - Guide Complet">
+    <meta property="og:description" content="Guide complet pour utiliser le livret de suivi des compétences professionnelles DWWM">
+    
+    <link rel="shortcut icon" href="images/dwwm-2025-illustration.svg" type="image/x-icon">
+    <title>Livret de suivi des compétences DWWM 2025 - Guide complet | MODE 83</title>
+    
+    <!-- Preconnect pour améliorer les performances -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Bootstrap 5.3.0 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    
+    <!-- Google Fonts optimisé -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #ec4899;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --info-color: #3b82f6;
+            --dark-color: #1e293b;
+            --light-color: #f8fafc;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --gradient-rainbow: linear-gradient(90deg, #667eea, #764ba2, #f093fb, #f5576c, #4facfe, #00f2fe, #43e97b, #38f9d7);
+            
+            /* Variables responsive */
+            --spacing-xs: clamp(0.25rem, 1vw, 0.5rem);
+            --spacing-sm: clamp(0.5rem, 2vw, 1rem);
+            --spacing-md: clamp(1rem, 3vw, 2rem);
+            --spacing-lg: clamp(1.5rem, 4vw, 3rem);
+            --spacing-xl: clamp(2rem, 5vw, 4rem);
+            
+            --font-xs: clamp(0.625rem, 2vw, 0.875rem);
+            --font-sm: clamp(0.75rem, 2.5vw, 1rem);
+            --font-base: clamp(0.875rem, 3vw, 1.125rem);
+            --font-lg: clamp(1rem, 3.5vw, 1.5rem);
+            --font-xl: clamp(1.25rem, 4vw, 2rem);
+            --font-2xl: clamp(1.5rem, 5vw, 2.5rem);
+            --font-3xl: clamp(1.75rem, 6vw, 3rem);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: clamp(12px, 2vw, 16px);
+        }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            color: var(--dark-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        /* Barre de progression en haut avec dégradé arc-en-ciel */
+        #progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: clamp(3px, 0.5vh, 5px);
+            background: var(--gradient-rainbow);
+            background-size: 200% 100%;
+            animation: rainbow 3s linear infinite;
+            z-index: 9999;
+            transition: width 0.1s ease-out;
+            box-shadow: 0 2px 10px rgba(102, 126, 234, 0.5);
+        }
+
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        /* Particules d'arrière-plan animées */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: clamp(2px, 0.5vw, 4px);
+            height: clamp(2px, 0.5vw, 4px);
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            animation: float 15s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100vh) translateX(50px); opacity: 0; }
+        }
+
+        /* Container principal avec glassmorphism */
+        .main-container {
+            position: relative;
+            z-index: 1;
+            max-width: min(1200px, 95vw);
+            margin: 0 auto;
+            padding: var(--spacing-md) var(--spacing-sm);
+            width: 100%;
+        }
+
+        /* Header avec effet glassmorphism */
+        .header-section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border-radius: clamp(15px, 3vw, 30px);
+            padding: var(--spacing-lg) var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 0.8s ease-out;
+            text-align: center;
+            width: 100%;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header-section h1 {
+            font-size: var(--font-3xl);
+            font-weight: 700;
+            background: linear-gradient(135deg, #ffffff 0%, #e0e7ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: var(--spacing-sm);
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s ease-in-out infinite;
+            word-break: break-word;
+            line-height: 1.2;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        .header-section .subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: var(--font-base);
+            font-weight: 300;
+            word-break: break-word;
+        }
+
+        .header-section .badge-custom {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.2);
+            color: #10b981;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: 50px;
+            font-weight: 600;
+            margin-top: var(--spacing-sm);
+            border: 2px solid #10b981;
+            animation: glow 2s ease-in-out infinite;
+            font-size: var(--font-xs);
+            word-break: break-word;
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(16, 185, 129, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.8); }
+        }
+
+        /* Sections avec effet glassmorphism */
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: clamp(15px, 3vw, 25px);
+            padding: var(--spacing-lg) var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            animation: fadeInUp 0.8s ease-out;
+            width: 100%;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-section h2 {
+            font-size: var(--font-2xl);
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-md);
+            position: relative;
+            padding-bottom: var(--spacing-sm);
+            word-break: break-word;
+        }
+
+        .content-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: clamp(50px, 10vw, 100px);
+            height: clamp(3px, 0.5vh, 4px);
+            background: var(--gradient-1);
+            border-radius: 2px;
+        }
+
+        .content-section h3 {
+            font-size: var(--font-xl);
+            font-weight: 600;
+            color: var(--secondary-color);
+            margin-top: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+            word-break: break-word;
+        }
+
+        .content-section h4 {
+            font-size: var(--font-lg);
+            font-weight: 600;
+            color: var(--dark-color);
+            margin-top: var(--spacing-sm);
+            margin-bottom: var(--spacing-sm);
+            word-break: break-word;
+        }
+
+        .content-section p,
+        .content-section li {
+            font-size: var(--font-base);
+            color: var(--dark-color);
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.8;
+            word-break: break-word;
+        }
+
+        /* Cards pour exemples */
+        .example-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: clamp(10px, 2vw, 15px);
+            padding: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+            border: 2px solid rgba(99, 102, 241, 0.2);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .example-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
+            border-color: var(--primary-color);
+        }
+
+        .example-card .icon {
+            font-size: var(--font-2xl);
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .example-card h4 {
+            font-size: var(--font-lg);
+            font-weight: 600;
+            color: var(--dark-color);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* Liste avec puces personnalisées */
+        .custom-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .custom-list li {
+            position: relative;
+            padding-left: var(--spacing-lg);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .custom-list li::before {
+            content: '\f058';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--success-color);
+            font-size: var(--font-lg);
+        }
+
+        /* Alertes personnalisées */
+        .alert-custom {
+            border-radius: clamp(10px, 2vw, 15px);
+            padding: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+            border-left: 4px solid;
+            display: flex;
+            align-items: flex-start;
+            gap: var(--spacing-sm);
+        }
+
+        .alert-custom.alert-info {
+            background: rgba(59, 130, 246, 0.1);
+            border-color: var(--info-color);
+            color: #1e40af;
+        }
+
+        .alert-custom.alert-warning {
+            background: rgba(245, 158, 11, 0.1);
+            border-color: var(--warning-color);
+            color: #92400e;
+        }
+
+        .alert-custom.alert-success {
+            background: rgba(16, 185, 129, 0.1);
+            border-color: var(--success-color);
+            color: #065f46;
+        }
+
+        .alert-custom.alert-danger {
+            background: rgba(239, 68, 68, 0.1);
+            border-color: #ef4444;
+            color: #991b1b;
+        }
+
+        .alert-custom i {
+            font-size: var(--font-xl);
+            flex-shrink: 0;
+        }
+
+        /* Tableau de compétences */
+        .competences-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin-bottom: var(--spacing-md);
+            overflow-x: auto;
+            display: block;
+        }
+
+        .competences-table thead {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .competences-table th,
+        .competences-table td {
+            padding: var(--spacing-sm);
+            text-align: left;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            font-size: var(--font-sm);
+        }
+
+        .competences-table tbody tr:nth-child(even) {
+            background: rgba(99, 102, 241, 0.05);
+        }
+
+        .competences-table tbody tr:hover {
+            background: rgba(99, 102, 241, 0.1);
+        }
+
+        /* Badges de niveau */
+        .niveau-badge {
+            display: inline-block;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: 50px;
+            font-size: var(--font-xs);
+            font-weight: 600;
+            margin: var(--spacing-xs);
+        }
+
+        .niveau-badge.debutant {
+            background: rgba(239, 68, 68, 0.2);
+            color: #991b1b;
+            border: 1px solid #ef4444;
+        }
+
+        .niveau-badge.intermediaire {
+            background: rgba(245, 158, 11, 0.2);
+            color: #92400e;
+            border: 1px solid var(--warning-color);
+        }
+
+        .niveau-badge.avance {
+            background: rgba(59, 130, 246, 0.2);
+            color: #1e40af;
+            border: 1px solid var(--info-color);
+        }
+
+        .niveau-badge.maitrise {
+            background: rgba(16, 185, 129, 0.2);
+            color: #065f46;
+            border: 1px solid var(--success-color);
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-left: var(--spacing-lg);
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: clamp(10px, 2vw, 15px);
+            top: 0;
+            bottom: 0;
+            width: clamp(2px, 0.4vw, 3px);
+            background: var(--gradient-1);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: calc(-1 * var(--spacing-lg) + clamp(6px, 1.3vw, 10px));
+            top: clamp(5px, 1vw, 10px);
+            width: clamp(12px, 2.5vw, 18px);
+            height: clamp(12px, 2.5vw, 18px);
+            background: white;
+            border: 3px solid var(--primary-color);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+        }
+
+        .timeline-content {
+            background: white;
+            border-radius: clamp(10px, 2vw, 15px);
+            padding: var(--spacing-md);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Accordéon personnalisé */
+        .accordion-button:not(.collapsed) {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .accordion-button:focus {
+            box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25);
+        }
+
+        /* Barre de progression pour compétences */
+        .progress-competence {
+            height: clamp(20px, 4vw, 30px);
+            background: rgba(99, 102, 241, 0.1);
+            border-radius: 50px;
+            overflow: hidden;
+            margin: var(--spacing-sm) 0;
+        }
+
+        .progress-competence-bar {
+            height: 100%;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: var(--font-sm);
+            transition: width 0.5s ease;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border-radius: clamp(15px, 3vw, 30px);
+            padding: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+            text-align: center;
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: var(--font-sm);
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid white;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer a:hover {
+            opacity: 0.8;
+        }
+
+        /* Bouton retour en haut */
+        #back-to-top {
+            position: fixed;
+            bottom: clamp(20px, 4vw, 40px);
+            right: clamp(20px, 4vw, 40px);
+            width: clamp(45px, 9vw, 60px);
+            height: clamp(45px, 9vw, 60px);
+            background: var(--gradient-1);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            font-size: var(--font-lg);
+        }
+
+        #back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        #back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.6);
+        }
+
+        /* Animations pour le scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Highlight box */
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            border-left: 4px solid var(--primary-color);
+            border-radius: clamp(10px, 2vw, 15px);
+            padding: var(--spacing-md);
+            margin: var(--spacing-md) 0;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .competences-table {
+                font-size: var(--font-xs);
+            }
+
+            .timeline {
+                padding-left: var(--spacing-md);
+            }
+        }
+
+        /* Accessibilité */
+        .keyboard-navigation *:focus {
+            outline: 3px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+
+        /* Print styles */
+        @media print {
+            body {
+                background: white;
+            }
+
+            .particles,
+            #progress-bar,
+            #back-to-top,
+            .footer {
+                display: none;
+            }
+
+            .content-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Barre de progression -->
+    <div id="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" aria-hidden="true"></div>
+
+    <!-- Container principal -->
+    <div class="main-container">
+        <!-- Header -->
+        <header class="header-section">
+            <h1>
+                <i class="fas fa-clipboard-check" aria-hidden="true"></i>
+                Livret de suivi des compétences
+            </h1>
+            <p class="subtitle">
+                Titre Professionnel Développeur Web et Web Mobile (DWWM)<br>
+                RNCP37674 - Niveau 5 (Bac+2) - Année 2025
+            </p>
+            <span class="badge-custom" style="color: #fff;">
+                <i class="fas fa-chart-line" aria-hidden="true"></i> Suivez votre progression
+            </span>
+        </header>
+
+        <!-- Introduction -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-info-circle" aria-hidden="true"></i> Qu'est-ce que le livret de suivi ?</h2>
+            <p>
+                Le <strong>livret de suivi des compétences professionnelles</strong> est un outil pédagogique essentiel qui vous accompagne tout au long de votre formation DWWM. <br> Il permet de suivre, documenter et valider l'acquisition progressive de chacune des compétences du référentiel RNCP37674.
+            </p>
+            
+            <div class="alert-custom alert-info">
+                <i class="fas fa-lightbulb"></i>
+                <div>
+                    <strong>Objectif du livret :</strong> <br> Vous permettre de visualiser votre progression, identifier vos points forts et les compétences à renforcer, et constituer une preuve tangible de votre montée en compétences pour le jury.
+                </div>
+            </div>
+
+            <h3><i class="fas fa-clipboard-list"></i> À quoi sert le livret de suivi ?</h3>
+            <ul class="custom-list">
+                <li><strong>Auto-évaluation :</strong> Évaluez régulièrement votre niveau sur chaque compétence</li>
+                <li><strong>Traçabilité :</strong> Documentez les activités et projets qui démontrent vos compétences</li>
+                <li><strong>Validation formateur :</strong> Le formateur valide votre progression et vous donne des feedbacks</li>
+                <li><strong>Préparation à l'examen :</strong> Identifiez les compétences à consolider avant le jury</li>
+                <li><strong>Preuve de progression :</strong> Montrez au jury votre évolution tout au long de la formation</li>
+            </ul>
+
+            <div class="alert-custom alert-success">
+                <i class="fas fa-star"></i>
+                <div>
+                    <strong>Important !</strong> <br> Le livret de suivi est un document vivant qui évolue tout au long de votre formation. <br> Mettez-le à jour régulièrement (idéalement chaque semaine) pour refléter fidèlement votre progression.
+                </div>
+            </div>
+        </section>
+
+        <!-- Les 3 CCP et leurs compétences -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-sitemap"></i> Les Compétences du Titre DWWM 2025</h2>
+            <p>
+                Le titre DWWM est structuré en <strong>3 CCP (Certificats de Compétences Professionnelles)</strong> regroupant un total de <strong>13 compétences professionnelles</strong>.
+            </p>
+
+            <div class="accordion" id="accordionCCP">
+                <!-- CCP 1 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ccp1">
+                            <i class="fas fa-code me-2"></i> CCP 1 - Développer la partie front-end d'une application web ou web mobile sécurisée
+                        </button>
+                    </h3>
+                    <div id="ccp1" class="accordion-collapse collapse show" data-bs-parent="#accordionCCP">
+                        <div class="accordion-body">
+                            <h4>Compétences à valider :</h4>
+                            <ul class="custom-list">
+                                <li><strong>C1.1</strong> - Installer et configurer son environnement de travail en fonction du projet</li>
+                                <li><strong>C1.2</strong> - Maquetter des interfaces utilisateur web ou web mobile</li>
+                                <li><strong>C1.3</strong> - Réaliser des interfaces utilisateur statiques web ou web mobile</li>
+                                <li><strong>C1.4</strong> - Développer des interfaces utilisateur dynamiques web ou web mobile</li>
+                            </ul>
+                            
+                            <div class="highlight-box mt-3">
+                                <h5><i class="fas fa-tools"></i> Outils et technologies :</h5>
+                                <p><strong>HTML5, CSS3, JavaScript, Frameworks front-end (React, Vue.js, Angular, Bootstrap 5), Figma, Adobe XD, Git, VS Code</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CCP 2 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ccp2">
+                            <i class="fas fa-server me-2"></i> CCP 2 - Développer la partie back-end d'une application web ou web mobile sécurisée
+                        </button>
+                    </h3>
+                    <div id="ccp2" class="accordion-collapse collapse" data-bs-parent="#accordionCCP">
+                        <div class="accordion-body">
+                            <h4>Compétences à valider :</h4>
+                            <ul class="custom-list">
+                                <li><strong>C2.1</strong> - Mettre en place une base de données relationnelle</li>
+                                <li><strong>C2.2</strong> - Développer des composants d'accès aux données SQL et NoSQL</li>
+                                <li><strong>C2.3</strong> - Développer des composants métier coté serveur</li>
+                                <li><strong>C2.4</strong> - Documenter le déploiement d'une application dynamique web ou web mobile</li>
+                            </ul>
+                            
+                            <div class="highlight-box mt-3">
+                                <h5><i class="fas fa-tools"></i> Outils et technologies :</h5>
+                                <p><strong>PHP, Python, Node.js, MySQL, PostgreSQL, MongoDB, API REST, Postman, Docker, Apache/Nginx</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CCP 3 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ccp3">
+                            <i class="fas fa-drafting-compass me-2"></i> CCP 3 - Concevoir et développer une application web ou web mobile
+                        </button>
+                    </h3>
+                    <div id="ccp3" class="accordion-collapse collapse" data-bs-parent="#accordionCCP">
+                        <div class="accordion-body">
+                            <h4>Compétences à valider :</h4>
+                            <ul class="custom-list">
+                                <li><strong>C3.1</strong> - Analyser les besoins et maquetter une application web ou web mobile</li>
+                                <li><strong>C3.2</strong> - Définir l'architecture logicielle d'une application web ou web mobile</li>
+                                <li><strong>C3.3</strong> - Concevoir et mettre en place une base de données relationnelle</li>
+                                <li><strong>C3.4</strong> - Développer une application web ou web mobile en couches</li>
+                                <li><strong>C3.5</strong> - Préparer et exécuter les plans de tests d'une application</li>
+                            </ul>
+                            
+                            <div class="highlight-box mt-3">
+                                <h5><i class="fas fa-tools"></i> Outils et technologies :</h5>
+                                <p><strong>UML, Merise, MCD/MLD/MPD, Architecture MVC, Design Patterns, Tests unitaires (PHPUnit, Jest), Méthodologies Agile/Scrum</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert-custom alert-info mt-3">
+                <i class="fas fa-calculator"></i>
+                <div>
+                    <strong>Total :</strong> <br> 13 compétences professionnelles à valider pour obtenir le titre complet DWWM. <br> Vous pouvez également obtenir un ou plusieurs CCP séparément si vous ne validez pas l'ensemble du titre.
+                </div>
+            </div>
+        </section>
+
+        <!-- Niveaux d'acquisition -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-chart-line"></i> Les niveaux d'acquisition des compétences</h2>
+            <p>
+                Pour chaque compétence, vous devez évaluer votre niveau d'acquisition selon 4 niveaux progressifs :
+            </p>
+
+            <div class="row g-3 mt-3">
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <span class="niveau-badge debutant"><i class="fas fa-seedling"></i> Niveau 1</span>
+                        <h4>Débutant / Non acquis</h4>
+                        <p><strong>Description :</strong> Vous avez découvert la compétence mais ne pouvez pas encore l'appliquer de manière autonome.</p>
+                        <p><strong>Indicateurs :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Besoin d'aide constante</li>
+                            <li>Connaissances théoriques limitées</li>
+                            <li>Difficulté à réaliser les tâches liées</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <span class="niveau-badge intermediaire"><i class="fas fa-leaf"></i> Niveau 2</span>
+                        <h4>Intermédiaire / En cours d'acquisition</h4>
+                        <p><strong>Description :</strong> Vous commencez à maîtriser la compétence mais avez encore besoin d'accompagnement.</p>
+                        <p><strong>Indicateurs :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Autonomie partielle</li>
+                            <li>Réalisation avec quelques erreurs</li>
+                            <li>Besoin de validation régulière</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <span class="niveau-badge avance"><i class="fas fa-tree"></i> Niveau 3</span>
+                        <h4>Avancé / Acquis</h4>
+                        <p><strong>Description :</strong> Vous maîtrisez la compétence et pouvez l'appliquer de manière autonome dans des situations courantes.</p>
+                        <p><strong>Indicateurs :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Autonomie dans les tâches standards</li>
+                            <li>Peu d'erreurs, capacité d'autocorrection</li>
+                            <li>Bonne compréhension des concepts</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <span class="niveau-badge maitrise"><i class="fas fa-crown"></i> Niveau 4</span>
+                        <h4>Expertise / Maîtrise complète</h4>
+                        <p><strong>Description :</strong> Vous excellez dans cette compétence, même dans des situations complexes, et pouvez enseigner aux autres.</p>
+                        <p><strong>Indicateurs :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Autonomie totale, même face à l'imprévu</li>
+                            <li>Capacité d'optimisation et d'innovation</li>
+                            <li>Aptitude à former et conseiller</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert-custom alert-warning mt-3">
+                <i class="fas fa-exclamation-triangle"></i>
+                <div>
+                    <strong>Soyez honnête !</strong> <br> L'auto-évaluation doit être réaliste. <br> Surévaluer vos compétences vous desservira lors de l'entretien avec le jury. <br> À l'inverse, sous-évaluer vos acquis ne rend pas justice à votre travail.
+                </div>
+            </div>
+        </section>
+
+        <!-- Comment remplir le livret -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-pen"></i> Comment remplir le livret de suivi ?</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-calendar-week"></i> 1. Rythme de mise à jour</h4>
+                        <p><strong>Fréquence recommandée :</strong> Chaque semaine ou après chaque module/projet important</p>
+                        <ul class="custom-list">
+                            <li>Bloquez 30 minutes en fin de semaine pour faire le point</li>
+                            <li>Notez les activités et exercices réalisés</li>
+                            <li>Évaluez votre progression sur chaque compétence travaillée</li>
+                            <li>Identifiez les preuves à collecter (captures, code, documents)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-clipboard-list"></i> 2. Documenter les activités</h4>
+                        <p>Pour chaque compétence, notez :</p>
+                        <ul class="custom-list">
+                            <li><strong>Date :</strong> Quand avez-vous travaillé cette compétence ?</li>
+                            <li><strong>Activité/Projet :</strong> Quel exercice ou projet avez-vous réalisé ?</li>
+                            <li><strong>Description :</strong> Qu'avez-vous fait concrètement ?</li>
+                            <li><strong>Difficultés rencontrées :</strong> Quels obstacles avez-vous surmontés ?</li>
+                            <li><strong>Solutions apportées :</strong> Comment avez-vous résolu les problèmes ?</li>
+                            <li><strong>Preuves :</strong> Captures d'écran, lien GitHub, extrait de code</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-user-check"></i> 3. Auto-évaluation</h4>
+                        <p>Évaluez votre niveau pour chaque compétence :</p>
+                        <div class="highlight-box">
+                            <p><strong>Questions à vous poser :</strong></p>
+                            <ul style="padding-left: 1.5rem;">
+                                <li>Puis-je réaliser cette tâche seul(e) ?</li>
+                                <li>Ai-je besoin d'aide ou de documentation ?</li>
+                                <li>Suis-je capable d'expliquer les concepts aux autres ?</li>
+                                <li>Puis-je gérer des situations imprévues ?</li>
+                            </ul>
+                        </div>
+                        <p class="mt-2">Positionnez-vous sur un des 4 niveaux et justifiez votre choix.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-chalkboard-teacher"></i> 4. Validation formateur</h4>
+                        <p>Présentez régulièrement votre livret à votre formateur :</p>
+                        <ul class="custom-list">
+                            <li>Le formateur vérifie vos évaluations</li>
+                            <li>Il peut confirmer, ajuster ou commenter votre niveau</li>
+                            <li>Il vous donne des conseils pour progresser</li>
+                            <li>Il signe ou valide électroniquement vos acquis</li>
+                            <li>Planifiez des points réguliers (mensuels minimum)</li>
+                        </ul>
+                        <div class="alert-custom alert-success">
+                            <i class="fas fa-comments"></i>
+                            <div>
+                                <strong>Communication :</strong> <br> N'attendez pas d'être en difficulté pour solliciter votre formateur. <br> Un suivi régulier permet d'identifier rapidement les points à améliorer.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-paperclip"></i> 5. Collecte des preuves</h4>
+                        <p>Constituez un dossier de preuves organisé :</p>
+                        <ul class="custom-list">
+                            <li>Créez un dossier numérique bien structuré</li>
+                            <li>Organisez par CCP et par compétence</li>
+                            <li>Nommez vos fichiers clairement (C1.2_Maquette_ProjetX.png)</li>
+                            <li>Gardez des extraits de code commentés</li>
+                            <li>Sauvegardez les liens vers vos dépôts GitHub</li>
+                            <li>Conservez les feedbacks formateurs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-chart-bar"></i> 6. Suivi de la progression</h4>
+                        <p>Visualisez votre évolution :</p>
+                        <ul class="custom-list">
+                            <li>Créez un tableau de bord de vos compétences</li>
+                            <li>Identifiez les compétences maîtrisées (niveau 3-4)</li>
+                            <li>Repérez les compétences à renforcer (niveau 1-2)</li>
+                            <li>Définissez un plan d'action pour progresser</li>
+                            <li>Célébrez vos progrès !</li>
+                        </ul>
+                        
+                        <div class="mt-3">
+                            <h5>Exemple de visualisation :</h5>
+                            <div class="progress-competence">
+                                <div class="progress-competence-bar" style="width: 75%;">
+                                    75% des compétences acquises
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exemple de fiche compétence -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-file-alt"></i> Exemple de fiche de suivi d'une compétence</h2>
+            
+            <div class="highlight-box">
+                <h4><strong>Compétence C1.3</strong> - Réaliser des interfaces utilisateur statiques web ou web mobile</h4>
+                
+                <table class="competences-table mt-3">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Activité/Projet</th>
+                            <th>Description</th>
+                            <th>Niveau</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>15/09/2025</td>
+                            <td>TP Landing Page</td>
+                            <td>Création d'une landing page responsive avec HTML5 et CSS3. Utilisation de Flexbox et Grid. Validation W3C réussie.</td>
+                            <td><span class="niveau-badge intermediaire">Niveau 2</span></td>
+                        </tr>
+                        <tr>
+                            <td>10/10/2025</td>
+                            <td>Projet Portfolio</td>
+                            <td>Développement complet d'un portfolio personnel responsive. Animations CSS, optimisation des images, SEO de base.</td>
+                            <td><span class="niveau-badge avance">Niveau 3</span></td>
+                        </tr>
+                        <tr>
+                            <td>20/11/2025</td>
+                            <td>Projet E-commerce</td>
+                            <td>Intégration des pages produits avec CSS avancé (variables, SCSS). Accessibilité WCAG AA. Performance Lighthouse >90.</td>
+                            <td><span class="niveau-badge maitrise">Niveau 4</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="mt-3">
+                    <h5><i class="fas fa-comment-dots"></i> Commentaires formateur :</h5>
+                    <p style="font-style: italic; color: var(--dark-color);">
+                        "Excellente progression sur cette compétence. Le portfolio montre une bonne maîtrise du responsive design. <br> Pour le projet e-commerce, j'ai particulièrement apprécié l'attention portée à l'accessibilité et aux performances. <br> Niveau 4 validé. - Jean-Claude Lugo le : 25/11/2024"
+                    </p>
+                </div>
+
+                <div class="mt-3">
+                    <h5><i class="fas fa-link"></i> Preuves associées :</h5>
+                    <ul style="padding-left: 1.5rem;">
+                        <li>Capture d'écran du portfolio : <code>C1.3_Portfolio_Desktop.png</code></li>
+                        <li>Capture mobile : <code>C1.3_Portfolio_Mobile.png</code></li>
+                        <li>Rapport Lighthouse : <code>C1.3_Lighthouse_Report.pdf</code></li>
+                        <li>Lien GitHub : <code>github.com/monpseudo/portfolio</code></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="alert-custom alert-info mt-3">
+                <i class="fas fa-info-circle"></i>
+                <div>
+                    <strong>Astuce :</strong> <br> Plus vos fiches sont détaillées et documentées, plus il sera facile de rédiger votre Dossier Professionnel et de préparer votre présentation devant le jury.
+                </div>
+            </div>
+        </section>
+
+        <!-- Erreurs à éviter -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-exclamation-circle"></i> Erreurs courantes à éviter</h2>
+            
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="alert-custom alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>❌ Ne rien noter pendant la formation</strong>
+                            <p>Attendre la fin de la formation pour remplir le livret est une erreur majeure. <br> Vous aurez oublié la majorité de ce que vous avez fait.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="alert-custom alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>❌ Surévaluer ses compétences</strong>
+                            <p>Se positionner au niveau 4 sur toutes les compétences n'est pas crédible et sera rapidement démasqué par le jury lors des questions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="alert-custom alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>❌ Descriptions trop vagues</strong>
+                            <p>"J'ai fait du HTML" ne suffit pas. Précisez : "Création d'un formulaire de contact avec validation HTML5 et attributs ARIA pour l'accessibilité".</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="alert-custom alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>❌ Absence de preuves</strong>
+                            <p>Un livret sans captures d'écran, sans liens GitHub, sans traces concrètes sera difficile à défendre devant le jury.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="alert-custom alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>❌ Ne pas solliciter le formateur</strong>
+                            <p>Le livret doit être validé régulièrement par le formateur. <br> N'attendez pas le dernier moment pour le faire vérifier.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="alert-custom alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>❌ Oublier des compétences</strong>
+                            <p>Assurez-vous de couvrir toutes les 13 compétences du référentiel. <br> Une compétence non documentée sera considérée comme non acquise.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conseils pratiques -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-lightbulb"></i> Conseils pratiques pour un livret efficace</h2>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="example-card">
+                        <div class="icon" style="color: var(--success-color);"><i class="fas fa-calendar-check"></i></div>
+                        <h4>1. Ritualisez la mise à jour</h4>
+                        <p>Définissez un créneau fixe chaque semaine <br> (par exemple, vendredi après-midi) pour mettre à jour votre livret. Intégrez cela dans votre routine de formation.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="example-card">
+                        <div class="icon" style="color: var(--info-color);"><i class="fas fa-folder-open"></i></div>
+                        <h4>2. Organisez vos preuves</h4>
+                        <p>Créez immédiatement une structure de dossiers claire : CCP1/C1.1/, CCP1/C1.2/, etc. Déposez-y vos preuves au fur et à mesure.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="example-card">
+                        <div class="icon" style="color: var(--warning-color);"><i class="fas fa-camera"></i></div>
+                        <h4>3. Capturez tout</h4>
+                        <p>Prenez des captures d'écran systématiquement : votre code, vos interfaces, vos résultats de tests, vos configurations. Vous ne savez jamais ce qui sera utile.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="example-card">
+                        <div class="icon" style="color: var(--accent-color);"><i class="fas fa-code-branch"></i></div>
+                        <h4>4. Commitez régulièrement</h4>
+                        <p>Utilisez Git pour tous vos projets. Des commits réguliers et bien commentés constituent des preuves horodatées de votre travail.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="example-card">
+                        <div class="icon" style="color: var(--primary-color);"><i class="fas fa-comments"></i></div>
+                        <h4>5. Échangez avec vos pairs</h4>
+                        <p>Comparez vos livrets avec d'autres stagiaires. <br> Cela vous donnera des idées sur la manière de documenter vos compétences et d'évaluer votre niveau.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="example-card">
+                        <div class="icon" style="color: var(--secondary-color);"><i class="fas fa-trophy"></i></div>
+                        <h4>6. Célébrez vos progrès</h4>
+                        <p>Quand vous passez un niveau sur une compétence, prenez le temps de l'apprécier. <br> Cela renforce votre motivation et votre confiance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Utilisation du livret pour l'examen -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-graduation-cap"></i> Utilisation du livret pour l'examen</h2>
+            
+            <p>
+                Le livret de suivi est un outil précieux pour préparer votre passage devant le jury. <br> Voici comment l'exploiter au mieux :
+            </p>
+
+            <div class="row g-3 mt-3">
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-file-alt"></i> Pour le Dossier Professionnel</h4>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Source d'informations pour les pratiques professionnelles</li>
+                            <li>Répertoire de preuves déjà collectées</li>
+                            <li>Historique de votre progression</li>
+                            <li>Aide à identifier vos meilleurs projets</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-project-diagram"></i> Pour le Dossier Projet</h4>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Trace de vos compétences techniques acquises</li>
+                            <li>Documentation de votre méthodologie</li>
+                            <li>Exemples concrets de résolution de problèmes</li>
+                            <li>Preuve de votre capacité d'évolution</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-microphone"></i> Pour l'Entretien Oral</h4>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Rafraîchir votre mémoire sur tous vos projets</li>
+                            <li>Préparer des exemples concrets pour chaque compétence</li>
+                            <li>Identifier les points que le jury pourrait questionner</li>
+                            <li>Avoir des anecdotes et difficultés surmontées à raconter</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <h4><i class="fas fa-chart-pie"></i> Pour l'Auto-évaluation</h4>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Identifier les compétences à renforcer avant l'examen</li>
+                            <li>Planifier des révisions ciblées</li>
+                            <li>Mesurer votre état de préparation</li>
+                            <li>Ajuster votre plan de préparation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert-custom alert-success mt-3">
+                <i class="fas fa-star"></i>
+                <div>
+                    <strong>Astuce du formateur :</strong> <br> Deux semaines avant votre examen, relisez intégralement votre livret de suivi. <br> Cela vous permettra de vous remémorer l'ensemble de votre parcours et d'être parfaitement préparé aux questions du jury.
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline de suivi -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-calendar-alt"></i> Calendrier type de suivi</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5><i class="fas fa-flag-checkered"></i> Début de formation</h5>
+                        <ul class="custom-list">
+                            <li>Création de votre livret de suivi</li>
+                            <li>Présentation du référentiel RNCP37674</li>
+                            <li>Mise en place de l'organisation (dossiers, outils)</li>
+                            <li>Première auto-évaluation (état des lieux initial)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5><i class="fas fa-calendar-week"></i> Chaque semaine</h5>
+                        <ul class="custom-list">
+                            <li>Mise à jour des activités réalisées</li>
+                            <li>Collecte des preuves et captures d'écran</li>
+                            <li>Auto-évaluation des compétences travaillées</li>
+                            <li>Identification des difficultés rencontrées</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5><i class="fas fa-calendar-check"></i> Chaque mois</h5>
+                        <ul class="custom-list">
+                            <li>Point avec le formateur sur la progression</li>
+                            <li>Validation des niveaux atteints</li>
+                            <li>Ajustement du plan de formation si nécessaire</li>
+                            <li>Bilan des compétences acquises et à renforcer</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5><i class="fas fa-chart-line"></i> Mi-parcours (3-4 mois)</h5>
+                        <ul class="custom-list">
+                            <li>Évaluation intermédiaire complète</li>
+                            <li>Bilan approfondi avec le formateur</li>
+                            <li>Identification des compétences à prioriser</li>
+                            <li>Ajustement de la stratégie d'apprentissage</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5><i class="fas fa-rocket"></i> 2 mois avant l'examen</h5>
+                        <ul class="custom-list">
+                            <li>État des lieux final des compétences</li>
+                            <li>Identification des derniers points à travailler</li>
+                            <li>Intensification sur les compétences faibles</li>
+                            <li>Début de la préparation des dossiers (DP et Projet)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5><i class="fas fa-check-circle"></i> 2 semaines avant l'examen</h5>
+                        <ul class="custom-list">
+                            <li>Finalisation du livret de suivi</li>
+                            <li>Dernière validation formateur</li>
+                            <li>Relecture complète de tout le parcours</li>
+                            <li>Préparation mentale et révisions ciblées</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Outils et supports -->
+        <section class="content-section fade-in">
+            <h2><i class="fas fa-tools"></i> Outils et supports recommandés</h2>
+
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <div class="icon"><i class="fas fa-file-excel"></i></div>
+                        <h4>Tableur (Excel, Google Sheets)</h4>
+                        <p><strong>Avantages :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Structure claire et organisée</li>
+                            <li>Filtres et tris pour analyser la progression</li>
+                            <li>Graphiques de suivi automatiques</li>
+                            <li>Partage facile avec le formateur</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <div class="icon"><i class="fas fa-file-word"></i></div>
+                        <h4>Traitement de texte <br> (Word, Google Docs)</h4>
+                        <p><strong>Avantages :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Descriptions détaillées possibles</li>
+                            <li>Insertion facile d'images et captures</li>
+                            <li>Mise en forme professionnelle</li>
+                            <li>Export en PDF simple</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <div class="icon"><i class="fas fa-cloud"></i></div>
+                        <h4>Plateformes en ligne (Notion, Trello)</h4>
+                        <p><strong>Avantages :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Accès depuis n'importe où</li>
+                            <li>Collaboration en temps réel</li>
+                            <li>Organisation flexible (tableaux, listes, vues)</li>
+                            <li>Liens vers preuves externes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="example-card">
+                        <div class="icon"><i class="fas fa-code-branch"></i></div>
+                        <h4>GitHub / GitLab</h4>
+                        <p><strong>Avantages :</strong></p>
+                        <ul style="font-size: var(--font-sm); padding-left: 1.2rem;">
+                            <li>Historique complet de vos projets</li>
+                            <li>Preuves horodatées de votre travail</li>
+                            <li>Commits commentés = documentation</li>
+                            <li>Portfolio visible par le jury</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert-custom alert-info mt-3">
+                <i class="fas fa-info-circle"></i>
+                <div>
+                    <strong>Recommandation :</strong> <br> Choisissez l'outil avec lequel vous êtes le plus à l'aise. <br> L'important est la régularité de mise à jour, pas la perfection de l'outil. <br> Un simple tableur bien tenu vaut mieux qu'une plateforme sophistiquée mais jamais utilisée.
+                </div>
+            </div>
+        </section>
+
+        <!-- Message de motivation -->
+        <section class="content-section fade-in" style="text-align: center;">
+            <h2 style="color: var(--primary-color);"><i class="fas fa-heart"></i> Message d'encouragement</h2>
+            <p style="font-size: var(--font-lg); font-weight: 600; color: var(--dark-color);">
+                Le livret de suivi est bien plus qu'un simple document administratif. <br> C'est le reflet de votre parcours d'apprentissage, de vos efforts, de votre persévérance et de votre évolution en tant que futur développeur web et web mobile.
+            </p>
+            <p style="font-size: var(--font-base);">
+                Chaque compétence validée est une victoire. <br> Chaque difficulté surmontée vous rapproche de votre objectif. <br> Le livret vous permet de prendre conscience du chemin parcouru et de la distance qui vous sépare encore de votre titre professionnel.
+            </p>
+            <p style="font-size: var(--font-base); font-weight: 600;">
+                Soyez rigoureux dans votre suivi, soyez honnête dans vos évaluations et soyez fier de votre progression. <br> Vous êtes sur la bonne voie ! 💪
+            </p>
+            <div style="margin-top: var(--spacing-md);">
+                <span class="badge-custom" style="font-size: var(--font-base); padding: var(--spacing-sm) var(--spacing-md);">
+                    <i class="fas fa-chart-line"></i> Continuez sur cette lancée !
+                </span>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p><strong>Document réalisé par MODE 83 - Centre de formation du numérique et des innovations</strong></p>
+            <p>Formateur : Jean-Claude Lugo | Draguignan, France</p>
+            <p>Formation DWWM - Développeur Web et Web Mobile</p>
+            <p class="mt-3">
+                <small>
+                    &copy; 2025 MODE 83. Titre Professionnel DWWM - RNCP37674 - Niveau 5 (Bac+2)
+                    <br>
+                    Pour plus d'informations : 
+                    <a href="https://www.francecompetences.fr/recherche/rncp/37674/" target="_blank" rel="noopener noreferrer">
+                        France compétences
+                    </a>
+                </small>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Bouton retour en haut -->
+    <button id="back-to-top" aria-label="Retour en haut de la page" title="Retour en haut">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+    <script>
+        // Strict mode pour éviter les erreurs
+        'use strict';
+
+        // Fonction pour générer les particules
+        function createParticles() {
+            const particlesContainer = document.querySelector('.particles');
+            if (!particlesContainer) return;
+
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 15 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Barre de progression au scroll
+        function updateProgressBar() {
+            const progressBar = document.getElementById('progress-bar');
+            if (!progressBar) return;
+
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight;
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollPercent = (scrollTop / (documentHeight - windowHeight)) * 100;
+
+            progressBar.style.width = scrollPercent + '%';
+            progressBar.setAttribute('aria-valuenow', Math.round(scrollPercent));
+        }
+
+        // Bouton retour en haut
+        function toggleBackToTopButton() {
+            const backToTopBtn = document.getElementById('back-to-top');
+            if (!backToTopBtn) return;
+
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        }
+
+        // Fonction pour remonter en haut
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Intersection Observer pour les animations au scroll
+        function initScrollAnimations() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '100px',
+                threshold: 0.05
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(function(element) {
+                observer.observe(element);
+            });
+            
+            // Forcer l'affichage des sections déjà visibles au chargement
+            setTimeout(function() {
+                fadeElements.forEach(function(element) {
+                    const rect = element.getBoundingClientRect();
+                    const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+                    if (isVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            }, 100);
+        }
+
+        // Initialisation au chargement de la page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Génération des particules
+            createParticles();
+
+            // Configuration du bouton retour en haut
+            const backToTopBtn = document.getElementById('back-to-top');
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener('click', scrollToTop);
+            }
+
+            // Animations au scroll
+            initScrollAnimations();
+
+            // Mise à jour initiale
+            updateProgressBar();
+            toggleBackToTopButton();
+        });
+
+        // Événements de scroll avec optimisation
+        let ticking = false;
+        window.addEventListener('scroll', function() {
+            if (!ticking) {
+                window.requestAnimationFrame(function() {
+                    updateProgressBar();
+                    toggleBackToTopButton();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        // Gestion du focus pour l'accessibilité
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Tab') {
+                document.body.classList.add('keyboard-navigation');
+            }
+        });
+
+        document.addEventListener('mousedown', function() {
+            document.body.classList.remove('keyboard-navigation');
+        });
+
+        // Performance : lazy loading des images (si ajout d'images)
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            img.src = img.dataset.src;
+                            img.removeAttribute('data-src');
+                            imageObserver.unobserve(img);
+                        }
+                    }
+                });
+            });
+
+            document.querySelectorAll('img[data-src]').forEach(function(img) {
+                imageObserver.observe(img);
+            });
+        }
+    </script>
+</body>
+</html>
